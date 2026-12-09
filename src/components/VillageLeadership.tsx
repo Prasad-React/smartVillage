@@ -18,7 +18,7 @@ const leaders = [
     category: "Village Leadership",
   },
   {
-    name: "Durgasi Ramakrishna",
+    name: "Durgasi Ramakrishna Garu",
     role: "Ward Member",
     con: "Kolliavalasa",
     image: "/wm.jpeg",
